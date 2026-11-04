@@ -1,8 +1,8 @@
 {
     "ids_properties/homogeneous_time": 1,
     "time": {
-        "map_type": "PLUGIN",
-        "plugin": "UDA",
+        "map_type": "DATA_SOURCE",
+        "data_source": "UDA",
         "args": {
             "signal": "/ESM/TIME"
         }
@@ -33,8 +33,8 @@
     "global_quantities/r0/value": 0.8,
     "global_quantities/r0/source": "Ask Lucy and Gabor",
     "_global_quantities/b0/value": {
-        "map_type": "PLUGIN",
-        "plugin": "UDA",
+        "map_type": "DATA_SOURCE",
+        "data_source": "UDA",
         "args": {
             "signal": "/EPM/INPUT/BVACRADIUSPRODUCT"
         },
@@ -42,8 +42,8 @@
         "comment": "Scaled by 1/r0, r0 hardcoded to be 0.8 --> 1.25"
     },
     "_global_quantities/b0/time": {
-        "map_type": "PLUGIN",
-        "plugin": "UDA",
+        "map_type": "DATA_SOURCE",
+        "data_source": "UDA",
         "args": {
             "signal": "/EPM/INPUT/BVACRADIUSPRODUCT",
             "time": true
@@ -343,8 +343,8 @@
     },
     "line_average/n_e/source": "/ESM/NEBAR",
     "_local/magnetic_axis/n_e/value": {
-        "map_type": "PLUGIN",
-        "plugin": "UDA",
+        "map_type": "DATA_SOURCE",
+        "data_source": "UDA",
         "args": {
             "signal": "<Not in EPM or ESM>"
         },
@@ -352,8 +352,8 @@
     },
     "_local/magnetic_axis/n_e/source": "Not available currently without postprocessing",
     "_local/magnetic_axis/t_e/value": {
-        "map_type": "PLUGIN",
-        "plugin": "UDA",
+        "map_type": "DATA_SOURCE",
+        "data_source": "UDA",
         "args": {
             "signal": "<Not in EPM or ESM>"
         }
