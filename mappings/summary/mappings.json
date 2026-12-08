@@ -107,14 +107,14 @@
         "map_type": "DATA_SOURCE",
         "data_source": "UDA",
         "args": {
-            "signal": "/ESM/POHM"
+            "signal": "/ESM/POWER/POHM"
         }
     },
     "_global_quantities/power_ohm/time": {
         "map_type": "DATA_SOURCE",
         "data_source": "UDA",
         "args": {
-            "signal": "/ESM/POHM",
+            "signal": "/ESM/POWER/POHM",
             "time": true
         }
     },
@@ -125,7 +125,7 @@
         "target": "time",
         "type": "LINEAR"
     },
-    "global_quantities/power_ohm/source": "/ESM/POHM",
+    "global_quantities/power_ohm/source": "/ESM/POWER/POHM",
     "_global_quantities/beta_tor_mhd/value": {
         "map_type": "DATA_SOURCE",
         "data_source": "UDA",
@@ -323,14 +323,14 @@
         "map_type": "DATA_SOURCE",
         "data_source": "UDA",
         "args": {
-            "signal": "/ESM/NEBAR"
+            "signal": "/ESM/DENSITY/NEBAR"
         }
     },
     "_line_average/n_e/time": {
         "map_type": "DATA_SOURCE",
         "data_source": "UDA",
         "args": {
-            "signal": "/ESM/NEBAR",
+            "signal": "/ESM/DENSITY/NEBAR",
             "time": true
         }
     },
@@ -341,7 +341,7 @@
         "target": "time",
         "type": "LINEAR"
     },
-    "line_average/n_e/source": "/ESM/NEBAR",
+    "line_average/n_e/source": "/ESM/DENSITY/NEBAR",
     "_local/magnetic_axis/n_e/value": {
         "map_type": "DATA_SOURCE",
         "data_source": "UDA",
